@@ -44,8 +44,9 @@ A content-based Movie Recommender System built using Python and Machine Learning
 
 4. Live Demo link:
 
-   Local URL: http://localhost:8502
-  Network URL: http://172.30.190.91:8502
+Local URL: http://localhost:8503
+  Network URL: http://172.30.190.91:8503
+
 
 
   
