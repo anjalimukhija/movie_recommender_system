@@ -1,8 +1,8 @@
-# 🎬 Movie Recommender System
+🎬 Movie Recommender System
 
 A content-based Movie Recommender System built using Python and Machine Learning. It recommends movies similar to the movie selected by the user.
 
-## 🚀 Features
+🚀 Features
 
 - Search and select a movie.
 - Get 5 similar movie recommendations.
@@ -10,7 +10,7 @@ A content-based Movie Recommender System built using Python and Machine Learning
 - Content-based filtering using Cosine Similarity.
 - Interactive web interface built with Streamlit.
 
-## 🛠️ Technologies Used
+🛠️ Technologies Used
 
 - Python
 - Pandas
@@ -20,7 +20,7 @@ A content-based Movie Recommender System built using Python and Machine Learning
 - Pickle
 - Git & Git LFS
 
-## 📂 Project Files
+📂 Project Files
 
 - `app.py` – Main Streamlit application.
 - `movies.pkl` – Movie dataset.
@@ -28,37 +28,27 @@ A content-based Movie Recommender System built using Python and Machine Learning
 - `similarity.pkl` – Similarity matrix used for recommendations.
 - `requirements.txt` – Required Python libraries.
 
-## ⚙️ Installation & Setup
+⚙️ Installation & Setup
 
-1. Clone the repository:
+1. Clone the repository:https://github.com/anjalimukhija/movie_recommender_system.git
 
-   
 
-2. Open the project folder:
 
-   ```bash
-   cd YOUR_REPOSITORY_NAME
-   ```
+2. Create a `.streamlit` folder and add a `secrets.toml` file inside it.
 
-3. Install dependencies:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. Create a `.streamlit` folder and add a `secrets.toml` file inside it.
-
-5. Add your TMDB API key to `secrets.toml`:
+3. Add your TMDB API key to `secrets.toml`:
 
    ```toml
    TMDB_API_KEY = "YOUR_TMDB_API_KEY"
    ```
 
-6. Run the application:
+4. Live Demo link:
 
-   ```bash
-   streamlit run app.py
-   ```
+   Local URL: http://localhost:8502
+  Network URL: http://172.30.190.91:8502
+
+
+  
 
 🧠 How It Works
 
@@ -66,8 +56,8 @@ The system uses content-based filtering to recommend movies based on similaritie
 
 🔑 API Configuration
 
-This project uses the TMDB API to fetch movie posters. You need your own TMDB API key to run the application.
+This project uses the TMDB API to fetch movie posters. 
 
-## 👩‍💻 Author
+👩‍💻 Author
 
 Created as a Machine Learning project using Python and Streamlit.
